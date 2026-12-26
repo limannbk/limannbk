@@ -12,11 +12,11 @@
 
 ---
 
-### 01 / THE JOURNEY
+<img src="./assets/journey.svg" alt="01 / THE JOURNEY" width="100%" />
 
 I build full-stack web applications and enjoy turning complex requirements into reliable software. My experience includes collaborative development, code reviews, testing and working on a real client project.
 
-### 02 / THE ARSENAL
+<img src="./assets/arsenal.svg" alt="02 / THE ARSENAL" width="100%" />
 
 <div align="center">
 
@@ -33,19 +33,24 @@ I build full-stack web applications and enjoy turning complex requirements into 
 
 </div>
 
-### 03 / THE WORKS
+<img src="./assets/works.svg" alt="03 / THE WORKS" width="100%" />
 
-**FurnitureShop — ESDP team project**
+| Project | Focus |
+| :--- | :--- |
+| **FurnitureShop** · ESDP | Full-stack e-commerce for a real client. Storefront, API, testing, documentation and code review. |
+| **Toplist China** | Web development project. |
 
-Full-stack e-commerce platform developed for a real client. Contributions include storefront functionality, API improvements, documentation, automated testing, code review and task analysis.
-
-**Toplist China**
-
-Web development project.
-
-### 04 / THE PATH
+<img src="./assets/path.svg" alt="04 / THE PATH" width="100%" />
 
 Currently deepening my understanding of software architecture, backend engineering and reliable application development.
+
+<img src="./assets/activity.svg" alt="05 / THE ACTIVITY" width="100%" />
+
+<div align="center">
+
+[![Contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=limannbk&bg_color=080D0B&color=9DCEAA&line=479B6C&point=D6DED7&area=true&area_color=214C35&hide_border=true)](https://github.com/limannbk)
+
+</div>
 
 ---
 
