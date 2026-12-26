@@ -1,6 +1,6 @@
 <div align="center">
 
-# L I M A N N B K
+<img src="./limannbk-ronin-1440.gif" alt="LIMANNBK — Emerald Ronin" width="100%" />
 
 **Sulaiman Bubakanov · Full-stack developer in training**
 
