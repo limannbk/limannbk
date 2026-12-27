@@ -35,10 +35,9 @@ I build full-stack web applications and enjoy turning complex requirements into 
 
 <img src="./assets/works.svg" alt="03 / THE WORKS" width="100%" />
 
-| Project | Focus |
-| :--- | :--- |
-| **FurnitureShop** · ESDP | Full-stack e-commerce for a real client. Storefront, API, testing, documentation and code review. |
-| **Toplist China** | Web development project. |
+<img src="./assets/furniture-card.svg" alt="FurnitureShop — ESDP client project: storefront, API, testing and code review" width="100%" />
+
+<img src="./assets/toplist-card.svg" alt="Toplist China — web development project" width="100%" />
 
 <img src="./assets/path.svg" alt="04 / THE PATH" width="100%" />
 
@@ -47,6 +46,9 @@ Currently deepening my understanding of software architecture, backend engineeri
 <img src="./assets/activity.svg" alt="05 / THE ACTIVITY" width="100%" />
 
 <div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=limannbk&amp;show_icons=true&amp;hide_border=true&amp;bg_color=080D0B&amp;title_color=9DCEAA&amp;text_color=B9CBBD&amp;icon_color=479B6C" alt="Public GitHub statistics" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=limannbk&amp;layout=compact&amp;hide_border=true&amp;bg_color=080D0B&amp;title_color=9DCEAA&amp;text_color=B9CBBD" alt="Public repository languages" width="49%" />
 
 [![Contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=limannbk&bg_color=080D0B&color=9DCEAA&line=479B6C&point=D6DED7&area=true&area_color=214C35&hide_border=true)](https://github.com/limannbk)
 
