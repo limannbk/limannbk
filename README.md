@@ -50,6 +50,9 @@ Currently deepening my understanding of software architecture, backend engineeri
 
 [![Contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=limannbk&bg_color=080D0B&color=9DCEAA&line=479B6C&point=D6DED7&area=true&area_color=214C35&hide_border=true)](https://github.com/limannbk)
 
+
+<img src="./assets/dragon.svg" alt="Emerald Dragon — contribution calendar" width="100%" />
+
 </div>
 
 ---
